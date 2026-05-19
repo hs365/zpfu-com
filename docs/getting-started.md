@@ -1,33 +1,35 @@
 # 快速开始
 
-## 注册账号
+## 1. 注册账号
 
-1. 访问 [vip.zpfu.com](https://vip.zpfu.com)
-2. 注册账号（支持微信/邮箱）
-3. 登录控制台
+访问 [vip.zpfu.com](https://vip.zpfu.com)，注册并登录。
 
-## 获取密钥
+## 2. 获取专属链接
 
-登录后，在「设置」→「API密钥」页面获取：
-- `API Key`：用于客户端接入
-- `Bot ID`：机器人唯一标识
+登录后在控制台获取您的**专属对话链接**，格式如：
+```
+https://ai.zpfu.com/demo/您的后缀
+```
 
-## 一行代码接入
+## 3. 一行代码接入
+
+在您的网站 `</body>` 前加入：
 
 ```html
 <script>
-  window.__AI_CONFIG__ = {
-    apiKey: '您的API密钥',
-    botId: '您的机器人ID'
-  };
+var ai_chat_url = "https://ai.zpfu.com/demo"; // 替换为您的专属链接
 </script>
 <script src="https://www.zpfu.com/embed.js"></script>
 ```
 
-将以上代码放入网页 `</body>` 前，立即拥有AI客服能力。
+## 4. 完成！
 
-## 下一步
+网页右下角会自动出现 💬 图标，客户点击即可与 AI 对话。
+
+---
+
+## 接下来
 
 - [网页嵌入完整指南](web-embed.md)
 - [微信公众号配置](wechat.md)
-- [API接口文档](api.md)
+- [API 接口文档](api.md)
